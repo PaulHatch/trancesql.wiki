@@ -1,5 +1,5 @@
 
-# Introduction
+## Introduction
 
 TraceSQL is a .NET library which aims to provide low-friction access to SQL databases without the use of an ORM. The library provides an API for defining SQL commands to be set to the server and a simple, robust, and extensible mapping library to map the query results to various result types.
 
