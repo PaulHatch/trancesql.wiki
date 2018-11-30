@@ -53,7 +53,7 @@ new Select
 // depending on the database being used.
 ```
 
-The goal of each of statement's API is to minimize the amount of extraneous code which appears in the query definition, making the result "almost SQL".
+The goal of each of statement's API is to minimize the amount of extraneous code which appears in the query definition, making the result close to the actual SQL command text it represents in order to minimize the cognitive load required to translate between the two.
 
 # Select
 TODO
