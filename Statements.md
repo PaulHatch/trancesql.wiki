@@ -1,0 +1,68 @@
+A `Command` instance is an enumerable collection of `ISqlStatement` instances. A `Command` requires one or more statements representing SQL operations to be rendered and executed. Statements include CRUD operations, as well as operations like `IF`, `CREATE`, and transaction statements.
+
+## Statement Conventions
+
+Statements make particularly heavy use of two C# language features in order to support code which is easier to read and write: implicit casting and collection initialization. For example, the `Select` command defines a `Columns` property which uses a special collection type that both supports implicit casting from `System.String` and `TranceSql.Column` as well as provides a number of `Add` overloads to simplify defining columns for the command.
+
+This means if we only want to select a single column, we can simply assign the columns property like so:
+
+```csharp
+new Select
+{
+  Columns = "column1"
+}
+// or
+new Select
+{
+  Columns = new Column("column1")
+}
+// or
+new Select
+{
+  Columns = { "column1" }
+}
+// or
+new Select
+{
+  Columns = { new Column("column1") }
+}
+// All of these are equivalent 
+```
+
+Multiple collection initializers provided allow for various scenarios, for example to specify the table name for a column, we can use the `Add(string, string)` initializer.
+
+```csharp
+new Select
+{
+  Columns = { { "my_table" "column1" } }
+}
+```
+
+Since collection initializers support "mix and match" types, we can use this to define a query clause with many elements of mixed types:
+
+```csharp
+new Select
+{
+  Columns = { 
+    { "my_table" "column1" },
+    "column2",
+    new Parameter("P1").As("param")
+  }
+}
+// This will render something like "SELECT my_table.column, column2, @P1 AS param..."
+// depending on the database being used.
+```
+
+The goal of each of statement's API is to minimize the amount of extraneous code which appears in the query definition, making the result "almost SQL".
+
+# Select
+TODO
+
+# Insert
+TODO
+
+# Update
+TODO
+
+# Delete
+TODO
