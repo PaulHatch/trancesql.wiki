@@ -59,17 +59,19 @@ The goal of each of statement's API is to minimize the amount of extraneous code
 
 The `Select` statement includes the following properties:
 
-## Columns
-A column collection which may be assigned a string,
+### Columns
+The columns property is a column collection which may be assigned or initialized with one or more SQL element values. Any ISqlElement is allowed, however obviously not all elements are valid.
 
 | Method | Type | Result |
 | ------ | ---- | ------ |
-| implicit cast | string | Single `Column` with specified string as name | 
-| implicit cast | ExpressionElement | Single column using provided element |
-| implicit cast | Alias | Single aliased element | 
+| implicit cast | `string` | Single `Column` with specified string as name | 
+| implicit cast | `ExpressionElement` | Single column using provided element |
+| implicit cast | `Alias` | Single aliased element | 
+| list initializer | `Add(ISqlElement column)` | Element provided |
 | list initializer | `Add(string column)` | `Column` with specified name |
 | list initializer | `Add(string table, string string)` | `Column` with specified column and table names |
 | list initializer | `Add(string schema, string table, string string)` | `Column` with specified column, table, and schema name |
+
 
 
 # Insert
