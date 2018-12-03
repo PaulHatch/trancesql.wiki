@@ -56,7 +56,21 @@ new Select
 The goal of each of statement's API is to minimize the amount of extraneous code which appears in the query definition, making the result close to the actual SQL command text it represents in order to minimize the cognitive load required to translate between the two.
 
 # Select
-TODO
+
+The `Select` statement includes the following properties:
+
+## Columns
+A column collection which may be assigned a string,
+
+| Method | Type | Result |
+| ------ | ---- | ------ |
+| implicit cast | string | Single `Column` with specified string as name | 
+| implicit cast | ExpressionElement | Single column using provided element |
+| implicit cast | Alias | Single aliased element | 
+| list initializer | `Add(string column)` | `Column` with specified name |
+| list initializer | `Add(string table, string string)` | `Column` with specified column and table names |
+| list initializer | `Add(string schema, string table, string string)` | `Column` with specified column, table, and schema name |
+
 
 # Insert
 TODO
