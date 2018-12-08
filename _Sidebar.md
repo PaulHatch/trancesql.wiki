@@ -4,5 +4,6 @@
   - [Insert](https://github.com/PaulHatch/trancesql/wiki/Statements#insert)
   - [Update](https://github.com/PaulHatch/trancesql/wiki/Statements#update)
   - [Delete](https://github.com/PaulHatch/trancesql/wiki/Statements#delete)
+- [Getting Query Results](https://github.com/PaulHatch/trancesql/wiki/Getting-Query-Results)
 - [Postgres Features](https://github.com/PaulHatch/trancesql/wiki/Postgres-Specific-Features)
 - [Streaming Results](https://github.com/PaulHatch/trancesql/wiki/Streaming-Results)
