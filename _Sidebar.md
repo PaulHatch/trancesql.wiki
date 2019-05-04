@@ -7,3 +7,4 @@
 - [Getting Query Results](https://github.com/PaulHatch/trancesql/wiki/Getting-Query-Results)
 - [Postgres Features](https://github.com/PaulHatch/trancesql/wiki/Postgres-Specific-Features)
 - [Streaming Results](https://github.com/PaulHatch/trancesql/wiki/Streaming-Results)
+- [DDL Support](https://github.com/PaulHatch/trancesql/wiki/Data-Definition-Language)
