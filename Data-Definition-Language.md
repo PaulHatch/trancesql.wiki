@@ -1,6 +1,6 @@
-# DDL Support
-
 As of version 0.8.0, all data definition language elements have been moved into the `TranceSql.Ddl` package. This package is designated as a prerelease version. As of this writing, there are no plans to extend DDL support beyond what is used by integration tests. The database schema is generally defined outside the context of an application or service's runtime code, and offering comprehensive support for each SQL variant is too large of an undertaking to prioritize at this time.
+
+## Supported Statements
 
 Currently `TranceSql.Ddl` offers the following SQL statements:
 
